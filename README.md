@@ -2,6 +2,10 @@
 
 A Model Context Protocol (MCP) server that lets you seamlessly use OpenAI's models right from Claude.
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/mzxrai-mcp-openai).
+
 ## Features
 
 - Direct integration with OpenAI's chat models
